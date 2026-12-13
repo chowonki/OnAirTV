@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1 tvg-chno="5" tvg-id="SBS.kr" tvg-name="SBS" group-title="지상파·종편",5 SBS
+udp://@239.255.41.44:40021
+#EXTINF:-1 tvg-chno="7" tvg-id="KBS2.kr" tvg-name="KBS2" group-title="지상파·종편",7 KBS2
+udp://@239.255.41.43:40020
+#EXTINF:-1 tvg-chno="9" tvg-id="KBS1.kr" tvg-name="KBS1" group-title="지상파·종편",9 KBS1
+udp://@239.255.41.43:40022
+#EXTINF:-1 tvg-chno="11" tvg-id="MBC.kr" tvg-name="MBC" group-title="지상파·종편",11 MBC
+udp://@239.255.41.46:40024
+#EXTINF:-1 tvg-chno="73" tvg-id="OCN.kr" tvg-name="OCN" group-title="영화",73 OCN
+udp://@239.255.41.47:40025
+#EXTINF:-1 tvg-chno="986" tvg-id="SPOTV.kr" tvg-name="SPOTV" group-title="스포츠",986 SPOTV
+udp://@239.255.41.48:40026
+#EXTINF:-1 tvg-chno="7" tvg-id="KBS2.kr" tvg-name="KBS2" group-title="대체 주소",7 KBS2 (대체 1)
+udp://@239.255.41.45:40023

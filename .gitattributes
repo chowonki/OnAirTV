@@ -1,0 +1,8 @@
+* text=auto eol=lf
+gradlew.bat text eol=crlf
+*.jar binary
+*.png binary
+*.ts binary
+# Preserve the exact playlist and XMLTV bytes used by the release build.
+app/src/*/assets/*.m3u8 -text whitespace=cr-at-eol
+app/src/*/assets/*.xml -text whitespace=cr-at-eol

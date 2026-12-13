@@ -1,0 +1,245 @@
+#EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_KR1.xml.gz" url-tvg="https://epgshare01.online/epgshare01/epg_ripper_KR1.xml.gz"
+#EXTINF:-1 tvg-id="YTN.kr" tvg-chno="0" tvg-name="YTN" group-title="뉴스",0 YTN
+udp://@239.192.47.7:49220
+#EXTINF:-1 tvg-id="CJ.온스타일플러스.kr" tvg-chno="2" tvg-name="CJ ONSTYLE+" group-title="홈쇼핑",2 CJ ONSTYLE+
+udp://@239.192.81.172:49220
+#EXTINF:-1 tvg-id="롯데홈쇼핑.kr" tvg-chno="4" tvg-name="롯데홈쇼핑" group-title="홈쇼핑",4 롯데홈쇼핑
+udp://@239.192.81.103:49220
+#EXTINF:-1 tvg-id="SBS.kr" tvg-chno="5" tvg-name="SBS" group-title="지상파·종편",5 SBS
+udp://@239.192.67.98:49220
+#EXTINF:-1 tvg-id="CJ.온스타일.kr" tvg-chno="6" tvg-name="CJ ONSTYLE" group-title="홈쇼핑",6 CJ ONSTYLE
+udp://@239.192.81.135:49220
+#EXTINF:-1 tvg-id="KBS2.kr" tvg-chno="7" tvg-name="KBS2" group-title="지상파·종편",7 KBS2
+udp://@239.192.67.99:49220
+#EXTINF:-1 tvg-id="현대홈쇼핑.kr" tvg-chno="8" tvg-name="현대홈쇼핑" group-title="홈쇼핑",8 현대홈쇼핑
+udp://@239.192.81.102:49220
+#EXTINF:-1 tvg-id="KBS1.kr" tvg-chno="9" tvg-name="KBS1" group-title="지상파·종편",9 KBS1
+udp://@239.192.67.100:49220
+#EXTINF:-1 tvg-id="GS.SHOP.kr" tvg-chno="10" tvg-name="GS SHOP" group-title="홈쇼핑",10 GS SHOP
+udp://@239.192.81.168:49220
+#EXTINF:-1 tvg-id="MBC.kr" tvg-chno="11" tvg-name="MBC" group-title="지상파·종편",11 MBC
+udp://@239.192.67.101:49220
+#EXTINF:-1 tvg-id="홈&쇼핑.kr" tvg-chno="12" tvg-name="홈&쇼핑" group-title="홈쇼핑",12 홈&쇼핑
+udp://@239.192.81.137:49220
+#EXTINF:-1 tvg-id="NS홈쇼핑.kr" tvg-chno="14" tvg-name="NS홈쇼핑" group-title="홈쇼핑",14 NS홈쇼핑
+udp://@239.192.81.136:49220
+#EXTINF:-1 tvg-id="JTBC.kr" tvg-chno="15" tvg-name="JTBC" group-title="지상파·종편",15 JTBC (수어방송)
+udp://@239.192.70.229:49220
+#EXTINF:-1 tvg-id="SK.stoa.kr" tvg-chno="17" tvg-name="SK stoa" group-title="홈쇼핑",17 SK stoa
+udp://@239.192.81.104:49220
+#EXTINF:-1 tvg-id="신세계쇼핑.kr" tvg-chno="19" tvg-name="신세계쇼핑" group-title="홈쇼핑",19 신세계쇼핑
+udp://@239.192.81.170:49220
+#EXTINF:-1 tvg-id="공영쇼핑.kr" tvg-chno="21" tvg-name="공영쇼핑" group-title="홈쇼핑",21 공영쇼핑
+udp://@239.192.81.169:49220
+#EXTINF:-1 tvg-id="KT알파쇼핑.kr" tvg-chno="22" tvg-name="kt알파 쇼핑" group-title="홈쇼핑",22 kt알파 쇼핑
+udp://@239.192.81.106:49220
+#EXTINF:-1 tvg-id="OBS.kr" tvg-chno="25" tvg-name="OBS" group-title="지상파·종편",25 OBS
+udp://@239.192.62.82:49220
+#EXTINF:-1 tvg-id="쇼핑엔티.kr" tvg-chno="29" tvg-name="쇼핑엔티" group-title="홈쇼핑",29 쇼핑엔티
+udp://@239.192.81.105:49220
+#EXTINF:-1 tvg-id="GS.MY.SHOP.kr" tvg-chno="31" tvg-name="GS MY SHOP" group-title="홈쇼핑",31 GS MY SHOP
+udp://@239.192.81.142:49220
+#EXTINF:-1 tvg-id="LOTTE.OneTV.kr" tvg-chno="33" tvg-name="롯데OneTV" group-title="홈쇼핑",33 롯데OneTV
+udp://@239.192.81.138:49220
+#EXTINF:-1 tvg-id="NS.SHOP+.kr" tvg-chno="35" tvg-name="NS Shop+" group-title="홈쇼핑",35 NS Shop+
+udp://@239.192.81.143:49220
+#EXTINF:-1 tvg-id="현대홈쇼핑+Shop.kr" tvg-chno="39" tvg-name="현대홈쇼핑+Shop" group-title="홈쇼핑",39 현대홈쇼핑+Shop
+udp://@239.192.81.171:49220
+#EXTINF:-1 tvg-id="JTBC4.kr" tvg-chno="55" tvg-name="JTBC4" group-title="예능",55 JTBC4
+udp://@239.192.62.64:49220
+#EXTINF:-1 tvg-id="더.라이프.kr" tvg-chno="67" tvg-name="더라이프" group-title="예능",67 더라이프
+udp://@239.192.62.81:49220
+#EXTINF:-1 tvg-id="OCN.Movies.kr" tvg-chno="72" tvg-name="OCN Movies" group-title="영화",72 OCN Movies
+udp://@239.192.67.227:49220
+#EXTINF:-1 tvg-id="OCN.kr" tvg-chno="73" tvg-name="OCN" group-title="영화",73 OCN
+udp://@239.192.67.226:49220
+#EXTINF:-1 tvg-id="OCN.Movies2.kr" tvg-chno="74" tvg-name="OCN Movies2" group-title="영화",74 OCN Movies2
+udp://@239.192.67.228:49220
+#EXTINF:-1 tvg-id="스크린.kr" tvg-chno="75" tvg-name="Screen" group-title="영화",75 Screen
+udp://@239.192.62.51:49220
+#EXTINF:-1 tvg-id="CINEF.kr" tvg-chno="78" tvg-name="Cinef" group-title="영화",78 Cinef
+udp://@239.192.62.52:49220
+#EXTINF:-1 tvg-id="시네마천국.kr" tvg-chno="84" tvg-name="시네마천국" group-title="영화",84 시네마천국
+udp://@239.192.62.58:49220
+#EXTINF:-1 tvg-id="EBS2.kr" tvg-chno="95" tvg-name="EBS2" group-title="교육",95 EBS2
+udp://@239.192.42.2:49220
+#EXTINF:-1 tvg-id="TheLife2.kr" tvg-chno="96" tvg-name="더라이프2" group-title="예능",96 더라이프2
+udp://@239.192.62.80:49220
+#EXTINF:-1 tvg-id="UMAX.kr" tvg-chno="103" tvg-name="UMAX" group-title="예능",103 UMAX
+udp://@239.192.81.34:49220
+#EXTINF:-1 tvg-id="UXN.kr" tvg-chno="120" tvg-name="UXN" group-title="UHD",120 UXN
+udp://@239.192.81.38:49220
+#EXTINF:-1 tvg-id="UHD.DreamTV.kr" tvg-chno="121" tvg-name="UHD Dream TV" group-title="UHD",121 UHD Dream TV
+udp://@239.192.81.37:49220
+#EXTINF:-1 tvg-id="ASIA.UHD.kr" tvg-chno="122" tvg-name="Asia UHD" group-title="UHD",122 Asia UHD
+udp://@239.192.81.36:49220
+#EXTINF:-1 tvg-id="SBS.NEX.kr" tvg-chno="124" tvg-name="SBS NEX" group-title="UHD",124 SBS NEX
+udp://@239.192.81.65:49220
+#EXTINF:-1 tvg-id="InUltra.kr" tvg-chno="125" tvg-name="InUltra" group-title="UHD",125 InUltra
+udp://@239.192.81.39:49220
+#EXTINF:-1 tvg-id="SPOTV.Golf.Plus.kr" tvg-chno="974" tvg-name="SPOTV GOLF PLUS" group-title="스포츠",974 SPOTV GOLF PLUS
+udp://@239.192.67.163:49220
+#EXTINF:-1 tvg-id="JTBC.Golf.kr" tvg-chno="976" tvg-name="JTBC GOLF" group-title="스포츠",976 JTBC GOLF
+udp://@239.192.67.165:49220
+#EXTINF:-1 tvg-id="SBS.Golf.kr" tvg-chno="977" tvg-name="SBS GOLF" group-title="스포츠",977 SBS GOLF
+udp://@239.192.67.164:49220
+#EXTINF:-1 tvg-id="SPOTV2.kr" tvg-chno="982" tvg-name="SPOTV2" group-title="스포츠",982 SPOTV2
+udp://@239.192.67.162:49220
+#EXTINF:-1 tvg-id="MBC.SPORTS+.kr" tvg-chno="983" tvg-name="MBC Sports+" group-title="스포츠",983 MBC Sports+
+udp://@239.192.67.131:49220
+#EXTINF:-1 tvg-id="SBS.Sports.kr" tvg-chno="984" tvg-name="SBS Sports" group-title="스포츠",984 SBS Sports
+udp://@239.192.67.130:49220
+#EXTINF:-1 tvg-id="KBS.N.Sports.kr" tvg-chno="985" tvg-name="KBSN 스포츠" group-title="스포츠",985 KBSN 스포츠
+udp://@239.192.67.132:49220
+#EXTINF:-1 tvg-id="SPOTV.kr" tvg-chno="986" tvg-name="SPOTV" group-title="스포츠",986 SPOTV
+udp://@239.192.67.133:49220
+#EXTINF:-1 tvg-id="SPOTV.Prime+(유료).kr" tvg-chno="987" tvg-name="SPOTV Prime+" group-title="스포츠",987 SPOTV Prime+
+udp://@239.192.62.83:49220
+#EXTINF:-1 tvg-id="SPOTV.Prime(유료).kr" tvg-chno="989" tvg-name="SPOTV Prime" group-title="스포츠",989 SPOTV Prime
+udp://@239.192.62.84:49220
+#EXTINF:-1 tvg-id="W쇼핑.kr" tvg-chno="999" tvg-name="W쇼핑" group-title="홈쇼핑",999 W쇼핑
+udp://@239.192.81.101:49220
+#EXTINF:-1 tvg-id="CJ.온스타일플러스.kr" tvg-chno="2" tvg-name="CJ ONSTYLE+" group-title="대체 주소",2 CJ ONSTYLE+ (대체 1)
+udp://@239.192.64.7:49220
+#EXTINF:-1 tvg-id="롯데홈쇼핑.kr" tvg-chno="4" tvg-name="롯데홈쇼핑" group-title="대체 주소",4 롯데홈쇼핑 (대체 1)
+udp://@239.192.81.195:49220
+#EXTINF:-1 tvg-id="롯데홈쇼핑.kr" tvg-chno="4" tvg-name="롯데홈쇼핑" group-title="대체 주소",4 롯데홈쇼핑 (대체 2)
+udp://@239.192.67.196:49220
+#EXTINF:-1 tvg-id="롯데홈쇼핑.kr" tvg-chno="4" tvg-name="롯데홈쇼핑" group-title="대체 주소",4 롯데홈쇼핑 (대체 3)
+udp://@239.192.56.5:49220
+#EXTINF:-1 tvg-id="CJ.온스타일.kr" tvg-chno="6" tvg-name="CJ ONSTYLE" group-title="대체 주소",6 CJ ONSTYLE (대체 1)
+udp://@239.192.81.193:49220
+#EXTINF:-1 tvg-id="CJ.온스타일.kr" tvg-chno="6" tvg-name="CJ ONSTYLE" group-title="대체 주소",6 CJ ONSTYLE (대체 2)
+udp://@239.192.67.194:49220
+#EXTINF:-1 tvg-id="CJ.온스타일.kr" tvg-chno="6" tvg-name="CJ ONSTYLE" group-title="대체 주소",6 CJ ONSTYLE (대체 3)
+udp://@239.192.58.11:49220
+#EXTINF:-1 tvg-id="현대홈쇼핑.kr" tvg-chno="8" tvg-name="현대홈쇼핑" group-title="대체 주소",8 현대홈쇼핑 (대체 1)
+udp://@239.192.67.195:49220
+#EXTINF:-1 tvg-id="현대홈쇼핑.kr" tvg-chno="8" tvg-name="현대홈쇼핑" group-title="대체 주소",8 현대홈쇼핑 (대체 2)
+udp://@239.192.48.4:49220
+#EXTINF:-1 tvg-id="GS.SHOP.kr" tvg-chno="10" tvg-name="GS SHOP" group-title="대체 주소",10 GS SHOP (대체 1)
+udp://@239.192.81.196:49220
+#EXTINF:-1 tvg-id="GS.SHOP.kr" tvg-chno="10" tvg-name="GS SHOP" group-title="대체 주소",10 GS SHOP (대체 2)
+udp://@239.192.67.197:49220
+#EXTINF:-1 tvg-id="GS.SHOP.kr" tvg-chno="10" tvg-name="GS SHOP" group-title="대체 주소",10 GS SHOP (대체 3)
+udp://@239.192.49.4:49220
+#EXTINF:-1 tvg-id="홈&쇼핑.kr" tvg-chno="12" tvg-name="홈&쇼핑" group-title="대체 주소",12 홈&쇼핑 (대체 1)
+udp://@239.192.53.6:49220
+#EXTINF:-1 tvg-id="NS홈쇼핑.kr" tvg-chno="14" tvg-name="NS홈쇼핑" group-title="대체 주소",14 NS홈쇼핑 (대체 1)
+udp://@239.192.65.6:49220
+#EXTINF:-1 tvg-id="NS홈쇼핑.kr" tvg-chno="14" tvg-name="NS홈쇼핑" group-title="대체 주소",14 NS홈쇼핑 (대체 2)
+udp://@239.192.52.10:49220
+#EXTINF:-1 tvg-id="SK.stoa.kr" tvg-chno="17" tvg-name="SK stoa" group-title="대체 주소",17 SK stoa (대체 1)
+udp://@239.192.69.12:49220
+#EXTINF:-1 tvg-id="SK.stoa.kr" tvg-chno="17" tvg-name="SK stoa" group-title="대체 주소",17 SK stoa (대체 2)
+udp://@239.192.64.12:49220
+#EXTINF:-1 tvg-id="SK.stoa.kr" tvg-chno="17" tvg-name="SK stoa" group-title="대체 주소",17 SK stoa (대체 3)
+udp://@239.192.65.9:49220
+#EXTINF:-1 tvg-id="SK.stoa.kr" tvg-chno="17" tvg-name="SK stoa" group-title="대체 주소",17 SK stoa (대체 4)
+udp://@239.192.66.9:49220
+#EXTINF:-1 tvg-id="신세계쇼핑.kr" tvg-chno="19" tvg-name="신세계쇼핑" group-title="대체 주소",19 신세계쇼핑 (대체 1)
+udp://@239.192.64.6:49220
+#EXTINF:-1 tvg-id="공영쇼핑.kr" tvg-chno="21" tvg-name="공영쇼핑" group-title="대체 주소",21 공영쇼핑 (대체 1)
+udp://@239.192.66.6:49220
+#EXTINF:-1 tvg-id="KT알파쇼핑.kr" tvg-chno="22" tvg-name="kt알파 쇼핑" group-title="대체 주소",22 kt알파 쇼핑 (대체 1)
+udp://@239.192.66.17:49220
+#EXTINF:-1 tvg-id="쇼핑엔티.kr" tvg-chno="29" tvg-name="쇼핑엔티" group-title="대체 주소",29 쇼핑엔티 (대체 1)
+udp://@239.192.69.109:49220
+#EXTINF:-1 tvg-id="GS.MY.SHOP.kr" tvg-chno="31" tvg-name="GS MY SHOP" group-title="대체 주소",31 GS MY SHOP (대체 1)
+udp://@239.192.66.4:49220
+#EXTINF:-1 tvg-id="LOTTE.OneTV.kr" tvg-chno="33" tvg-name="롯데OneTV" group-title="대체 주소",33 롯데OneTV (대체 1)
+udp://@239.192.69.11:49220
+#EXTINF:-1 tvg-id="현대홈쇼핑+Shop.kr" tvg-chno="39" tvg-name="현대홈쇼핑+Shop" group-title="대체 주소",39 현대홈쇼핑+Shop (대체 1)
+udp://@239.192.69.110:49220
+#EXTINF:-1 tvg-id="스크린.kr" tvg-chno="75" tvg-name="Screen" group-title="대체 주소",75 Screen (대체 1)
+udp://@239.192.67.229:49220
+#EXTINF:-1 tvg-id="W쇼핑.kr" tvg-chno="999" tvg-name="W쇼핑" group-title="대체 주소",999 W쇼핑 (대체 1)
+udp://@239.192.65.10:49220
+#EXTINF:-1 tvg-name="음악1" radio="true" group-title="B tv 뮤직 (301번)",음악1
+udp://@239.192.70.161:49220
+#EXTINF:-1 tvg-name="음악2" radio="true" group-title="B tv 뮤직 (301번)",음악2
+udp://@239.192.70.162:49220
+#EXTINF:-1 tvg-name="음악4" radio="true" group-title="B tv 뮤직 (301번)",음악4
+udp://@239.192.70.164:49220
+#EXTINF:-1 tvg-name="음악5" radio="true" group-title="B tv 뮤직 (301번)",음악5
+udp://@239.192.70.163:49220
+#EXTINF:-1 tvg-name="KISS_1" radio="true" group-title="B tv 뮤직 (301번)",KISS_1
+udp://@239.192.70.165:49220
+#EXTINF:-1 tvg-name="KISS_5" radio="true" group-title="B tv 뮤직 (301번)",KISS_5
+udp://@239.192.70.166:49220
+#EXTINF:-1 tvg-name="KISS_2" radio="true" group-title="B tv 뮤직 (301번)",KISS_2 (1)
+udp://@239.192.70.167:49220
+#EXTINF:-1 tvg-name="음악6" radio="true" group-title="B tv 뮤직 (301번)",음악6
+udp://@239.192.70.169:49220
+#EXTINF:-1 tvg-name="음악7" radio="true" group-title="B tv 뮤직 (301번)",음악7
+udp://@239.192.70.168:49220
+#EXTINF:-1 tvg-name="KISS_4" radio="true" group-title="B tv 뮤직 (301번)",KISS_4 (1)
+udp://@239.192.70.170:49220
+#EXTINF:-1 tvg-name="음악8" radio="true" group-title="B tv 뮤직 (301번)",음악8
+udp://@239.192.70.171:49220
+#EXTINF:-1 tvg-name="음악9" radio="true" group-title="B tv 뮤직 (301번)",음악9
+udp://@239.192.70.172:49220
+#EXTINF:-1 tvg-name="KISS_2" radio="true" group-title="B tv 뮤직 (301번)",KISS_2 (2)
+udp://@239.192.70.174:49220
+#EXTINF:-1 tvg-name="KISS_4" radio="true" group-title="B tv 뮤직 (301번)",KISS_4 (2)
+udp://@239.192.70.173:49220
+#EXTINF:-1 tvg-name="음악10" radio="true" group-title="B tv 뮤직 (301번)",음악10
+udp://@239.192.70.176:49220
+#EXTINF:-1 tvg-name="KISS_3" radio="true" group-title="B tv 뮤직 (301번)",KISS_3
+udp://@239.192.70.175:49220
+#EXTINF:-1 tvg-name="Satio2" radio="true" group-title="B tv 뮤직 (301번)",Satio2
+udp://@239.192.70.177:49220
+#EXTINF:-1 tvg-name="음악11" radio="true" group-title="B tv 뮤직 (301번)",음악11
+udp://@239.192.70.179:49220
+#EXTINF:-1 tvg-name="음악12" radio="true" group-title="B tv 뮤직 (301번)",음악12
+udp://@239.192.70.178:49220
+#EXTINF:-1 tvg-name="Satio9" radio="true" group-title="B tv 뮤직 (301번)",Satio9
+udp://@239.192.70.180:49220
+#EXTINF:-1 tvg-name="음악13" radio="true" group-title="B tv 뮤직 (301번)",음악13
+udp://@239.192.70.181:49220
+#EXTINF:-1 tvg-name="Satio8" radio="true" group-title="B tv 뮤직 (301번)",Satio8
+udp://@239.192.70.182:49220
+#EXTINF:-1 tvg-name="음악14" radio="true" group-title="B tv 뮤직 (301번)",음악14
+udp://@239.192.70.184:49220
+#EXTINF:-1 tvg-name="Satio4" radio="true" group-title="B tv 뮤직 (301번)",Satio4
+udp://@239.192.70.183:49220
+#EXTINF:-1 tvg-name="Satio15" radio="true" group-title="B tv 뮤직 (301번)",Satio15
+udp://@239.192.70.185:49220
+#EXTINF:-1 tvg-name="Satio12" radio="true" group-title="B tv 뮤직 (301번)",Satio12
+udp://@239.192.70.186:49220
+#EXTINF:-1 tvg-name="Satio1" radio="true" group-title="B tv 뮤직 (301번)",Satio1
+udp://@239.192.70.187:49220
+#EXTINF:-1 tvg-name="Satio14" radio="true" group-title="B tv 뮤직 (301번)",Satio14
+udp://@239.192.70.189:49220
+#EXTINF:-1 tvg-name="Satio13" radio="true" group-title="B tv 뮤직 (301번)",Satio13
+udp://@239.192.70.188:49220
+#EXTINF:-1 tvg-name="Satio3" radio="true" group-title="B tv 뮤직 (301번)",Satio3
+udp://@239.192.70.190:49220
+#EXTINF:-1 tvg-name="SPOTIME" group-title="번호 미확인",SPOTIME
+udp://@239.192.62.85:49220
+#EXTINF:-1 tvg-name="AI BTV" group-title="번호 미확인",AI BTV (1)
+udp://@239.192.67.34:49220
+#EXTINF:-1 tvg-name="AI BTV" group-title="번호 미확인",AI BTV (2)
+udp://@239.192.67.35:49220
+#EXTINF:-1 tvg-name="CTV 성인방송" group-title="번호 미확인",CTV 성인방송
+udp://@239.192.67.42:49220
+#EXTINF:-1 tvg-name="수어방송" group-title="번호 미확인",수어방송 (1)
+udp://@239.192.70.227:49220
+#EXTINF:-1 tvg-name="정보채널" group-title="번호 미확인",정보채널
+udp://@239.192.70.233:49220
+#EXTINF:-1 tvg-name="수어방송" group-title="번호 미확인",수어방송 (2)
+udp://@239.192.70.231:49220
+#EXTINF:-1 tvg-name="수어방송" group-title="번호 미확인",수어방송 (3)
+udp://@239.192.70.235:49220
+#EXTINF:-1 tvg-name="수어방송" group-title="번호 미확인",수어방송 (4)
+udp://@239.192.70.237:49220
+#EXTINF:-1 tvg-name="4채널" group-title="번호 미확인",4채널 (1)
+udp://@239.192.81.3:49220
+#EXTINF:-1 tvg-name="4채널" group-title="번호 미확인",4채널 (2)
+udp://@239.192.81.4:49220
+#EXTINF:-1 tvg-name="4채널" group-title="번호 미확인",4채널 (3)
+udp://@239.192.81.5:49220
+#EXTINF:-1 tvg-name="4채널" group-title="번호 미확인",4채널 (4)
+udp://@239.192.81.6:49220
+#EXTINF:-1 tvg-name="4채널" group-title="번호 미확인",4채널 (5)
+udp://@239.192.81.7:49220
